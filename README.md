@@ -5,12 +5,19 @@ To write a Python program using OpenCV to apply different smoothing filters (Ave
 
 ## The program performs the following operations:
 Read and display an input image
+
 Apply Averaging filter
+
 Apply Weighted Averaging filter
+
 Apply Gaussian filter
+
 Apply Median filter
+
 Apply Laplacian sharpening using kernel
+
 Apply Laplacian operator
+
 Display all outputs for comparison
 
 ## Software Used
